@@ -1,0 +1,359 @@
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>AgroTech Solutions - Dispositivos</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;900&family=Noto+Sans:wght@400;500;700;900&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body class="bg-[#fcf8f8]" style='font-family: "Be Vietnam Pro", "Noto Sans", sans-serif;'>
+    <div class="flex min-h-screen">
+        <!-- Barra lateral -->
+        <aside class="w-64 bg-[#fcf8f8] border-r border-[#e7d0d1] p-4 flex flex-col justify-between">
+            <div>
+                <div class="flex items-center gap-4 text-[#1b0e0e] mb-4">
+                    <svg class="w-5 h-5" viewBox="0 0 48 48" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M24 4H6V17.3333V30.6667H24V44H42V30.6667V17.3333H24V4Z" />
+                    </svg>
+                    <h2 class="text-lg font-bold ">AgroTech Solutions</h2>
+                </div>
+                <hr class="border-[#e7d0d1] mb-4" />
+                <nav class="flex flex-col gap-2">
+                    <a href="dashboard.html"
+                        class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-[#f3e7e8] transition">
+                        <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
+                            viewBox="0 0 24 24">
+                            <path fill-rule="evenodd"
+                                d="M11.293 3.293a1 1 0 0 1 1.414 0l6 6 2 2a1 1 0 0 1-1.414 1.414L19 12.414V19a2 2 0 0 1-2 2h-3a1 1 0 0 1-1-1v-3h-2v3a1 1 0 0 1-1 1H7a2 2 0 0 1-2-2v-6.586l-.293.293a1 1 0 0 1-1.414-1.414l2-2 6-6Z"
+                                clip-rule="evenodd" />
+                        </svg>
+
+                        <p class="text-sm font-medium">Inicio</p>
+                    </a>
+                    <a href="parcelas.html"
+                        class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-[#f3e7e8] transition">
+                        <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
+                            viewBox="0 0 24 24">
+                            <path
+                                d="M5 3a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H5Zm0 12a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2v-2a2 2 0 0 0-2-2H5Zm12 0a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2v-2a2 2 0 0 0-2-2h-2Zm0-12a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2h-2Z" />
+                            <path fill-rule="evenodd"
+                                d="M10 6.5a1 1 0 0 1 1-1h2a1 1 0 1 1 0 2h-2a1 1 0 0 1-1-1ZM10 18a1 1 0 0 1 1-1h2a1 1 0 1 1 0 2h-2a1 1 0 0 1-1-1Zm-4-4a1 1 0 0 1-1-1v-2a1 1 0 1 1 2 0v2a1 1 0 0 1-1 1Zm12 0a1 1 0 0 1-1-1v-2a1 1 0 1 1 2 0v2a1 1 0 0 1-1 1Z"
+                                clip-rule="evenodd" />
+                        </svg>
+
+
+                        <p class="text-sm font-medium">Parcelas</p>
+                    </a>
+
+                    <a href="dispositivos.html" class="flex items-center gap-3 px-3 py-2 bg-[#f3e7e8] rounded-lg ">
+                        <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
+                            viewBox="0 0 24 24">
+                            <path fill-rule="evenodd"
+                                d="M5 4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4Zm12 12V5H7v11h10Zm-5 1a1 1 0 1 0 0 2h.01a1 1 0 1 0 0-2H12Z"
+                                clip-rule="evenodd" />
+                        </svg>
+
+                        <p class="text-sm font-medium">Dispositivos</p>
+                    </a>
+                    <a href="reportes.html"
+                        class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-[#f3e7e8] transition">
+                        <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
+                            viewBox="0 0 24 24">
+                            <path fill-rule="evenodd"
+                                d="M5 3a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11.5c.07 0 .14-.007.207-.021.095.014.193.021.293.021h2a2 2 0 0 0 2-2V7a1 1 0 0 0-1-1h-1a1 1 0 1 0 0 2v11h-2V5a2 2 0 0 0-2-2H5Zm7 4a1 1 0 0 1 1-1h.5a1 1 0 1 1 0 2H13a1 1 0 0 1-1-1Zm0 3a1 1 0 0 1 1-1h.5a1 1 0 1 1 0 2H13a1 1 0 0 1-1-1Zm-6 4a1 1 0 0 1 1-1h6a1 1 0 1 1 0 2H7a1 1 0 0 1-1-1Zm0 3a1 1 0 0 1 1-1h6a1 1 0 1 1 0 2H7a1 1 0 0 1-1-1ZM7 6a1 1 0 0 0-1 1v3a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1V7a1 1 0 0 0-1-1H7Zm1 3V8h1v1H8Z"
+                                clip-rule="evenodd" />
+                        </svg>
+
+                        <p class="text-sm font-medium">Reportes</p>
+                    </a>
+                    <a href="alertas.html"
+                        class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-[#f3e7e8] transition">
+                        <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
+                            viewBox="0 0 24 24">
+                            <path
+                                d="M17.133 12.632v-1.8a5.406 5.406 0 0 0-4.154-5.262.955.955 0 0 0 .021-.106V3.1a1 1 0 0 0-2 0v2.364a.955.955 0 0 0 .021.106 5.406 5.406 0 0 0-4.154 5.262v1.8C6.867 15.018 5 15.614 5 16.807 5 17.4 5 18 5.538 18h12.924C19 18 19 17.4 19 16.807c0-1.193-1.867-1.789-1.867-4.175ZM8.823 19a3.453 3.453 0 0 0 6.354 0H8.823Z" />
+                        </svg>
+
+                        <p class="text-sm font-medium">Alertas</p>
+                    </a>
+                    <a href="usuarios.html"
+                        class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-[#f3e7e8] transition">
+                        <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
+                            viewBox="0 0 24 24">
+                            <path fill-rule="evenodd"
+                                d="M12 6a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Zm-1.5 8a4 4 0 0 0-4 4 2 2 0 0 0 2 2h7a2 2 0 0 0 2-2 4 4 0 0 0-4-4h-3Zm6.82-3.096a5.51 5.51 0 0 0-2.797-6.293 3.5 3.5 0 1 1 2.796 6.292ZM19.5 18h.5a2 2 0 0 0 2-2 4 4 0 0 0-4-4h-1.1a5.503 5.503 0 0 1-.471.762A5.998 5.998 0 0 1 19.5 18ZM4 7.5a3.5 3.5 0 0 1 5.477-2.889 5.5 5.5 0 0 0-2.796 6.293A3.501 3.501 0 0 1 4 7.5ZM7.1 12H6a4 4 0 0 0-4 4 2 2 0 0 0 2 2h.5a5.998 5.998 0 0 1 3.071-5.238A5.505 5.505 0 0 1 7.1 12Z"
+                                clip-rule="evenodd" />
+                        </svg>
+
+                        <p class="text-sm font-medium">Usuarios</p>
+                    </a>
+                </nav>
+            </div>
+            <div>
+                <p class="text-sm text-[#994d51] mb-2">Roles activos:</p>
+                <div class="flex flex-col gap-2">
+                    <span
+                        class="px-3 py-2 rounded-full bg-[#abcccd] text-white text-xs font-semibold">Administrador</span>
+                    <span class="px-3 py-2 rounded-full bg-[#b6abcd] text-white text-xs font-semibold">Técnico</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main content -->
+        <main class="flex-1 p-6">
+            <!-- Header -->
+            <div class="flex justify-between items-center mb-6">
+                <div>
+                    <h2 class="text-2xl font-bold text-[#1b0e0e]">Gestionar Dispositivos IoT</h2>
+                    <p class="text-sm text-[#994d51]">Administra tus sensores IoT, registra nuevos dispositivos y
+                        modifica o elimina los existentes.</p>
+                </div>
+                <!-- Selector de roles RF6 -->
+                <div>
+                    <label for="rol" class="text-sm font-medium text-[#1b0e0e] mr-2">Rol:</label>
+                    <select id="rol" class="rounded border border-[#e7d0d1] text-sm px-2 py-1">
+                        <option value="admin">Administrador</option>
+                        <option value="tecnico">Técnico</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Tabla de dispositivos RF2 -->
+            <div class="overflow-hidden rounded-xl border border-[#e7d0d1] mb-6">
+                <table class="min-w-full divide-y divide-[#e7d0d1]">
+                    <thead class="bg-[#f3e7e8]">
+                        <tr>
+                            <th class="px-4 py-2 text-left text-sm font-medium text-[#1b0e0e]">Nombre</th>
+                            <th class="px-4 py-2 text-left text-sm font-medium text-[#1b0e0e]">Tipo</th>
+                            <th class="px-4 py-2 text-left text-sm font-medium text-[#1b0e0e]">Estado</th>
+                            <th class="px-4 py-2 text-left text-sm font-medium text-[#1b0e0e]">Ubicación</th>
+                            <th class="px-4 py-2 text-left text-sm font-medium text-[#994d51]">Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-[#e7d0d1]">
+                        <tr>
+                            <td class="px-4 py-2 text-sm text-[#1b0e0e]">Sensor de Humedad 1</td>
+                            <td class="px-4 py-2 text-sm text-[#994d51]">Humedad del Suelo</td>
+                            <td class="px-4 py-2">
+                                <span
+                                    class="px-3 py-1 rounded-full bg-green-100 text-green-800 text-xs font-medium">Activo</span>
+                            </td>
+                            <td class="px-4 py-2 text-sm text-[#994d51]">Campo de Maíz</td>
+                            <td class="px-4 py-2 text-sm text-[#994d51] font-bold">Editar</td>
+                        </tr>
+                        <tr>
+                            <td class="px-4 py-2 text-sm text-[#1b0e0e]">Sensor de Temperatura 2</td>
+                            <td class="px-4 py-2 text-sm text-[#994d51]">Temperatura Ambiente</td>
+                            <td class="px-4 py-2">
+                                <span
+                                    class="px-3 py-1 rounded-full bg-red-100 text-red-800 text-xs font-medium">Inactivo</span>
+                            </td>
+                            <td class="px-4 py-2 text-sm text-[#994d51]">Invernadero</td>
+                            <td class="px-4 py-2 text-sm text-[#994d51] font-bold">Editar</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Botones de acción -->
+            <div class="flex gap-4">
+                <button onclick="abrirModal()" class="bg-[#cb3939] text-white px-4 py-2 rounded-full text-sm font-bold">
+                    Registrar Nuevo Dispositivo
+                </button>
+                <button onclick="simularAlerta()"
+                    class="bg-[#d4b76d] text-white px-4 py-2 rounded-full text-sm font-bold">
+                    Simular Alerta
+                </button>
+            </div>
+
+            <!-- Modal para registrar dispositivo RF2 -->
+            <div id="modal" class="hidden fixed inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+                <div class="bg-white p-6 rounded-xl shadow-lg w-96">
+                    <h3 class="text-lg font-bold text-[#1b0e0e] mb-4">Registrar Dispositivo</h3>
+                    <form class="flex flex-col gap-3">
+                        <input type="text" placeholder="Nombre"
+                            class="w-full rounded-xl border border-[#e7d0d1] bg-[#fcf8f8] px-4 py-2 text-[#1b0e0e] placeholder:text-[#994d51] focus:border-[e7d0d1] focus:ring-[#945252]"
+                            required />
+                        <input type="text" placeholder="Tipo"
+                            class="w-full rounded-xl border border-[#e7d0d1] bg-[#fcf8f8] px-4 py-2 text-[#1b0e0e] placeholder:text-[#994d51] focus:border-[e7d0d1] focus:ring-[#945252]"
+                            required />
+                        <input type="text" placeholder="Ubicación"
+                            class="w-full rounded-xl border border-[#e7d0d1] bg-[#fcf8f8] px-4 py-2 text-[#1b0e0e] placeholder:text-[#994d51] focus:border-[e7d0d1] focus:ring-[#945252]"
+                            required />
+                        <div class="flex justify-end gap-2">
+                            <button type="button" onclick="cerrarModal()"
+                                class="px-4 py-2 rounded bg-gray-200 text-sm">Cancelar</button>
+                            <button type="submit"
+                                class="px-4 py-2 rounded bg-green-100 text-green-800 text-sm">Guardar</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Toast alerta RF4 -->
+            <div id="toast"
+                class="hidden fixed bottom-5 right-5 bg-[#529d65] text-white px-4 py-2 rounded rounded-full">
+                Alerta enviada a correo/SMS.
+            </div>
+        </main>
+    </div>
+
+    <script>
+        const modal = document.getElementById("modal");
+        const toast = document.getElementById("toast");
+        const rol = document.getElementById("rol");
+
+        function abrirModal() { modal.classList.remove("hidden"); }
+        function cerrarModal() { modal.classList.add("hidden"); }
+        function simularAlerta() {
+            toast.classList.remove("hidden");
+            setTimeout(() => toast.classList.add("hidden"), 3000);
+        }
+
+        rol.addEventListener("change", () => {
+            if (rol.value === "tecnico") {
+                document.querySelectorAll("td.font-bold").forEach(td => td.classList.add("hidden"));
+            } else {
+                document.querySelectorAll("td.font-bold").forEach(td => td.classList.remove("hidden"));
+            }
+        });
+    </script>
+
+    <script>
+        // Responsive sidebar toggle for small screens
+        document.addEventListener("DOMContentLoaded", function () {
+            const aside = document.querySelector("aside");
+            const main = document.querySelector("main");
+
+            // Create hamburger button
+            const btn = document.createElement("button");
+            btn.innerHTML = `<svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>`;
+            btn.className = "md:hidden fixed top-4 left-4 z-30 bg-white border border-[#e7d0d1] rounded-full p-1 shadow";
+            btn.setAttribute("aria-label", "Abrir menú lateral");
+            document.body.appendChild(btn);
+
+            // Hide sidebar by default on small screens
+            function updateSidebar() {
+                if (window.innerWidth < 768) {
+                    aside.classList.add("fixed", "top-0", "left-0", "h-full", "z-40", "translate-x-[-100%]", "transition-transform", "duration-300");
+                    aside.classList.remove("w-64");
+                    main.classList.add("pt-16");
+                } else {
+                    aside.classList.remove("fixed", "top-0", "left-0", "h-full", "z-40", "translate-x-[-100%]", "transition-transform", "duration-300", "translate-x-0");
+                    aside.classList.add("w-64");
+                    main.classList.remove("pt-16");
+                }
+            }
+            updateSidebar();
+            window.addEventListener("resize", updateSidebar);
+
+            // Toggle sidebar
+            btn.addEventListener("click", function () {
+                if (aside.classList.contains("translate-x-0")) {
+                    aside.classList.replace("translate-x-0", "translate-x-[-100%]");
+                } else {
+                    aside.classList.replace("translate-x-[-100%]", "translate-x-0");
+                }
+            });
+
+            // Close sidebar when clicking outside (on small screens)
+            document.addEventListener("click", function (e) {
+                if (window.innerWidth >= 768) return;
+                if (!aside.contains(e.target) && !btn.contains(e.target)) {
+                    aside.classList.add("translate-x-[-100%]");
+                    aside.classList.remove("translate-x-0");
+                }
+            });
+            window.addEventListener("resize", handleResize);
+            handleResize();
+        });
+
+
+    </script>
+    <style>
+        @media (max-width: 1024px) {
+            main {
+                padding: 1rem !important;
+            }
+
+            table {
+                font-size: 0.95rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            aside {
+                width: 80vw !important;
+                min-width: 0 !important;
+                max-width: 90vw !important;
+            }
+
+            main {
+                padding: 0.5rem !important;
+            }
+
+            table,
+            thead,
+            tbody,
+            th,
+            td,
+            tr {
+                display: block;
+                width: 100%;
+            }
+
+            thead {
+                display: none;
+            }
+
+            tbody tr {
+                margin-bottom: 1rem;
+                border-bottom: 1px solid #e7d0d1;
+                background: #fff;
+                border-radius: 0.5rem;
+                box-shadow: 0 1px 2px #e7d0d1;
+            }
+
+            td {
+                padding: 0.75rem 1rem;
+                text-align: left;
+                position: relative;
+            }
+
+            td::before {
+                content: attr(data-label);
+                font-weight: bold;
+                color: #994d51;
+                display: block;
+                margin-bottom: 0.25rem;
+                font-size: 0.9em;
+            }
+        }
+    </style>
+    <script>
+        // Añadir data-label a las celdas para tabla responsiva
+        document.addEventListener("DOMContentLoaded", () => {
+            const headers = Array.from(document.querySelectorAll("table thead th")).map(th => th.textContent.trim());
+            document.querySelectorAll("table tbody tr").forEach(tr => {
+                tr.querySelectorAll("td").forEach((td, i) => {
+                    td.setAttribute("data-label", headers[i]);
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>

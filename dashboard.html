@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgroTech Solutions - Inicio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;900&family=Noto+Sans:wght@400;500;700;900&display=swap" />
+  <style>
+    body {
+      font-family: "Be Vietnam Pro", "Noto Sans", sans-serif;
+    }
+  </style>
+</head>
+
+<body class="min-h-screen bg-[#fcf8f8] flex flex-col">
+  <!-- Header -->
+  <header class="flex items-center justify-between border-b border-[#f3e7e8] px-10 py-3">
+    <div class="flex items-center gap-4 text-[#1b0e0e]">
+      <svg class="w-5 h-5" viewBox="0 0 48 48" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M24 4H6V17.3333V30.6667H24V44H42V30.6667V17.3333H24V4Z" />
+      </svg>
+      <h2 class="text-lg font-bold">AgroTech Solutions</h2>
+    </div>
+    <div class="flex items-center gap-8">
+      <nav class="flex items-center gap-9">
+        <a class="text-sm font-medium text-[#1b0e0e]" href="parcelas.html">Dashboard</a>
+        <a class="text-sm font-medium text-[#1b0e0e]" href="dispositivos.html">Dispositivos</a>
+        <a class="text-sm font-medium text-[#1b0e0e]" href="reportes.html">Reportes</a>
+        <a class="text-sm font-medium text-[#1b0e0e]" href="alertas.html">Alertas</a>
+        <a class="text-sm font-medium text-[#1b0e0e]" href="usuarios.html">Usuarios</a>
+      </nav>
+      <button
+        class="flex items-center justify-center h-10 px-2.5 bg-[#f3e7e8] rounded-full text-sm font-bold text-[#1b0e0e]">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20px" height="20px" fill="currentColor" viewBox="0 0 256 256">
+          <path
+            d="M221.8,175.94C216.25,166.38,208,139.33,208,104a80,80,0,1,0-160,0c0,35.34-8.26,62.38-13.81,71.94A16,16,0,0,0,48,200H88.81a40,40,0,0,0,78.38,0H208a16,16,0,0,0,13.8-24.06ZM128,216a24,24,0,0,1-22.62-16h45.24A24,24,0,0,1,128,216ZM48,184c7.7-13.24,16-43.92,16-80a64,64,0,1,1,128,0c0,36.05,8.28,66.73,16,80Z" />
+        </svg>
+      </button>
+      <div class="w-10 h-10 rounded-full bg-cover bg-center"
+        style='background-image: url("https://lh3.googleusercontent.com/a-/AOh14GgLdkk");'></div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 px-10 py-6 max-w-7xl mx-auto">
+    <!-- Resumen -->
+    <section class="mb-6">
+      <h2 class="text-[32px] font-bold text-[#1b0e0e]">
+        Resumen de Parcelas
+      </h2>
+      <p class="text-sm text-[#994d51]">
+        Visualiza el estado general de tus cultivos con datos en tiempo real.
+      </p>
+    </section>
+
+    <!-- Métricas -->
+    <section class="mb-8">
+      <h3 class="text-lg font-bold text-[#1b0e0e] mb-3">Métricas Clave</h3>
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <div class="p-6 border border-[#e7d0d1] rounded-xl">
+          <p class="text-base font-medium text-[#1b0e0e]">
+            Temperatura Promedio
+          </p>
+          <p class="text-2xl font-bold text-[#1b0e0e]">25°C</p>
+        </div>
+        <div class="p-6 border border-[#e7d0d1] rounded-xl">
+          <p class="text-base font-medium text-[#1b0e0e]">
+            Humedad del Suelo Promedio
+          </p>
+          <p class="text-2xl font-bold text-[#1b0e0e]">65%</p>
+        </div>
+        <div class="p-6 border border-[#e7d0d1] rounded-xl">
+          <p class="text-base font-medium text-[#1b0e0e]">
+            Nivel de Luz Promedio
+          </p>
+          <p class="text-2xl font-bold text-[#1b0e0e]">700 lux</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Alertas -->
+    <section class="mb-8">
+      <h3 class="text-lg font-bold text-[#1b0e0e] mb-3">Alertas Activas</h3>
+
+      <!-- Alerta 1 -->
+      <div class="flex flex-col md:flex-row gap-4 p-4 border border-[#e7d0d1] rounded-xl mb-4">
+        <div class="flex-1 flex flex-col gap-2">
+          <p class="text-base font-bold text-[#1b0e0e]">
+            Baja Humedad en Parcela A
+          </p>
+          <p class="text-sm text-[#994d51]">
+            La humedad del suelo en la Parcela A ha caído por debajo del
+            umbral recomendado. Se recomienda riego inmediato.
+          </p>
+          <button class="h-8 px-4 rounded-full bg-[#f3e7e8] text-sm font-medium text-[#1b0e0e] w-fit">
+            Ver Detalles
+          </button>
+        </div>
+        <div class="flex-1 rounded-xl bg-cover bg-center aspect-video"
+          style='background-image: url("https://picsum.photos/400/200");'></div>
+      </div>
+
+      <!-- Alerta 2 -->
+      <div class="flex flex-col md:flex-row gap-4 p-4 border border-[#e7d0d1] rounded-xl">
+        <div class="flex-1 flex flex-col gap-2">
+          <p class="text-base font-bold text-[#1b0e0e]">
+            Alta Temperatura en Parcela B
+          </p>
+          <p class="text-sm text-[#994d51]">
+            La temperatura en la Parcela B ha excedido el límite superior. Se
+            recomienda monitoreo cercano.
+          </p>
+          <button class="h-8 px-4 rounded-full bg-[#f3e7e8] text-sm font-medium text-[#1b0e0e] w-fit">
+            Ver Detalles
+          </button>
+        </div>
+        <div class="flex-1 rounded-xl bg-cover bg-center aspect-video"
+          style='background-image: url("https://picsum.photos/401/200");'></div>
+      </div>
+    </section>
+
+    <!-- Tabla de Parcelas -->
+    <section>
+      <h3 class="text-lg font-bold text-[#1b0e0e] mb-3">
+        Resumen de Parcelas
+      </h3>
+      <div class="overflow-hidden rounded-xl border border-[#e7d0d1]">
+        <table class="w-full">
+          <thead class="bg-[#fcf8f8]">
+            <tr>
+              <th class="px-4 py-3 text-left text-sm font-medium text-[#1b0e0e]">
+                Parcela
+              </th>
+              <th class="px-4 py-3 text-left text-sm font-medium text-[#1b0e0e]">
+                Ubicación
+              </th>
+              <th class="px-4 py-3 text-left text-sm font-medium text-[#1b0e0e]">
+                Temperatura
+              </th>
+              <th class="px-4 py-3 text-left text-sm font-medium text-[#1b0e0e]">
+                Humedad
+              </th>
+              <th class="px-4 py-3 text-left text-sm font-medium text-[#1b0e0e]">
+                Luz
+              </th>
+              <th class="px-4 py-3 text-left text-sm font-medium text-[#1b0e0e]">
+                Estado
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-t border-[#e7d0d1]">
+              <td class="px-4 py-2 text-sm text-[#1b0e0e]">Parcela A</td>
+              <td class="px-4 py-2 text-sm text-[#994d51]">
+                34.0522° N, 118.2437° W
+              </td>
+              <td class="px-4 py-2 text-sm text-[#994d51]">24°C</td>
+              <td class="px-4 py-2 text-sm text-[#994d51]">60%</td>
+              <td class="px-4 py-2 text-sm text-[#994d51]">650 lux</td>
+              <td class="px-4 py-2">
+                <button class="w-full h-8 rounded-full bg-[#f3e7e8] text-sm font-medium text-[#1b0e0e]">
+                  Normal
+                </button>
+              </td>
+            </tr>
+            <tr class="border-t border-[#e7d0d1]">
+              <td class="px-4 py-2 text-sm text-[#1b0e0e]">Parcela B</td>
+              <td class="px-4 py-2 text-sm text-[#994d51]">
+                34.0522° N, 118.2437° W
+              </td>
+              <td class="px-4 py-2 text-sm text-[#994d51]">28°C</td>
+              <td class="px-4 py-2 text-sm text-[#994d51]">70%</td>
+              <td class="px-4 py-2 text-sm text-[#994d51]">750 lux</td>
+              <td class="px-4 py-2">
+                <button class="w-full h-8 rounded-full bg-[#f3e7e8] text-sm font-medium text-[#1b0e0e]">
+                  Alerta
+                </button>
+              </td>
+            </tr>
+            <tr class="border-t border-[#e7d0d1]">
+              <td class="px-4 py-2 text-sm text-[#1b0e0e]">Parcela C</td>
+              <td class="px-4 py-2 text-sm text-[#994d51]">
+                34.0522° N, 118.2437° W
+              </td>
+              <td class="px-4 py-2 text-sm text-[#994d51]">26°C</td>
+              <td class="px-4 py-2 text-sm text-[#994d51]">68%</td>
+              <td class="px-4 py-2 text-sm text-[#994d51]">720 lux</td>
+              <td class="px-4 py-2">
+                <button class="w-full h-8 rounded-full bg-[#f3e7e8] text-sm font-medium text-[#1b0e0e]">
+                  Normal
+                </button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="mt-8 px-4 py-6 bg-[#f3e7e8] text-[#1b0e0e] text-center text-sm">
+    © 2025 AgroTech Solutions. Todos los derechos reservados.
+  </footer>
+
+  <script>
+    // Opcional: Cierra el menú al hacer clic fuera (para mejorar UX en móvil)
+    document.addEventListener("DOMContentLoaded", function () {
+      const btn = document.getElementById("menu-toggle");
+      const nav = document.getElementById("mobile-nav");
+      if (btn && nav) {
+        btn.addEventListener("click", () => {
+          nav.classList.toggle("hidden");
+        });
+        document.addEventListener("click", (e) => {
+          if (!btn.contains(e.target) && !nav.contains(e.target)) {
+            nav.classList.add("hidden");
+          }
+        });
+      }
+    });
+  </script>
+  <style>
+    /* Scroll horizontal para tablas en móvil */
+    @media (max-width: 640px) {
+      table {
+        min-width: 600px;
+      }
+    }
+  </style>
+  <script>
+    // No-op: solo para mantener el placeholder de scripts si se requiere
+  </script>
+</body>
+
+</html>

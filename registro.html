@@ -1,0 +1,135 @@
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>AgroTech Solutions - Registro</title>
+    <link rel="icon" type="image/x-icon" href="/assets/favicon.ico" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+</head>
+
+<body class="bg-[#fcf8f8] font-['Be_Vietnam_Pro','Noto_Sans',sans-serif] min-h-screen flex flex-col">
+    <!-- Header -->
+    <header class="flex items-center justify-between border-b border-[#f3e7e8] px-10 py-3">
+        <div class="flex items-center gap-3 text-[#1b0e0e]">
+            <svg class="w-5 h-5" viewBox="0 0 48 48" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                    d="M24 4H6V17.3333V30.6667H24V44H42V30.6667V17.3333H24V4Z"></path>
+            </svg>
+            <h1 class="text-lg font-bold">AgroTech Solutions</h1>
+        </div>
+        <nav class="flex items-center gap-8">
+            <a href="index.html"
+                class="rounded-full bg-[#f3e7e8] text-[#1b0e0e] px-4 py-2 text-sm font-bold hover:bg-gray-200 transition">
+                Iniciar sesión
+            </a>
+        </nav>
+    </header>
+
+    <!-- Registro -->
+    <main class="flex flex-1 justify-center items-center py-10 px-4">
+        <div class="w-full max-w-md bg-white rounded-xl shadow-md p-6">
+            <h2 class="text-center text-2xl font-bold text-[#1b0e0e] mb-6">Crear una cuenta</h2>
+
+            <form id="registroForm">
+                <!-- Nombre -->
+                <div class="mb-4">
+                    <label class="block text-[#1b0e0e] font-medium mb-2">Nombre completo</label>
+                    <input id="nombre" type="text" placeholder="Ingresa tu nombre completo"
+                        class="w-full rounded-xl border border-[#e7d0d1] bg-[#fcf8f8] px-4 py-3 text-[#1b0e0e] placeholder:text-[#994d51] focus:border-[#ea2a33] focus:ring-[#ea2a33]" />
+                </div>
+
+                <!-- Correo -->
+                <div class="mb-4">
+                    <label class="block text-[#1b0e0e] font-medium mb-2">Correo electrónico</label>
+                    <input id="correo" type="email" placeholder="Ingresa tu correo electrónico"
+                        class="w-full rounded-xl border border-[#e7d0d1] bg-[#fcf8f8] px-4 py-3 text-[#1b0e0e] placeholder:text-[#994d51] focus:border-[#ea2a33] focus:ring-[#ea2a33]" />
+                </div>
+
+                <!-- Nombre de la finca -->
+                <div class="mb-4">
+                    <label class="block text-[#1b0e0e] font-medium mb-2">Nombre de la finca</label>
+                    <input id="finca" type="text" placeholder="Ingresa el nombre de tu finca"
+                        class="w-full rounded-xl border border-[#e7d0d1] bg-[#fcf8f8] px-4 py-3 text-[#1b0e0e] placeholder:text-[#994d51] focus:border-[#ea2a33] focus:ring-[#ea2a33]" />
+                </div>
+
+                <!-- Contraseña -->
+                <div class="mb-6">
+                    <label class="block text-[#1b0e0e] font-medium mb-2">Contraseña</label>
+                    <input id="password" type="password" placeholder="Ingresa tu contraseña"
+                        class="w-full rounded-xl border border-[#e7d0d1] bg-[#fcf8f8] px-4 py-3 text-[#1b0e0e] placeholder:text-[#994d51] focus:border-[#ea2a33] focus:ring-[#ea2a33]" />
+                </div>
+
+                <!-- Botón -->
+                <button type="submit"
+                    class="w-full bg-[#ea2a33] text-white font-bold rounded-full py-3 hover:bg-[#c52229] transition">
+                    Registrarse
+                </button>
+            </form>
+
+            <!-- Mensaje de error -->
+            <p id="errorMsg" class="text-center text-sm text-red-500 mt-4 hidden">Por favor completa todos los campos.
+            </p>
+
+            <!-- Login link -->
+            <p class="text-center text-sm text-[#994d51] mt-4">
+                ¿Ya tienes una cuenta?
+                <a href="index.html" class="text-blue-500 font-medium">Inicia sesión</a>
+            </p>
+        </div>
+    </main>
+    <script>
+        document.getElementById('registroForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            const nombre = document.getElementById('nombre').value.trim();
+            const correo = document.getElementById('correo').value.trim();
+            const finca = document.getElementById('finca').value.trim();
+            const password = document.getElementById('password').value.trim();
+            const errorMsg = document.getElementById('errorMsg');
+
+            if (nombre && correo && finca && password) {
+                window.location.href = "dashboard.html";
+            } else {
+                errorMsg.classList.remove('hidden');
+            }
+        });
+    </script>
+
+    <script>
+        // Responsividad: Ajusta el padding del header y el ancho del formulario en pantallas pequeñas
+        tailwind.config = {
+            theme: {
+                extend: {
+                    screens: {
+                        'xs': '400px',
+                    }
+                }
+            }
+        };
+    </script>
+    <style>
+        @media (max-width: 640px) {
+            header {
+                padding-left: 1rem !important;
+                padding-right: 1rem !important;
+            }
+
+            main>div {
+                padding: 1.5rem !important;
+            }
+        }
+
+        @media (max-width: 480px) {
+            main>div {
+                max-width: 100% !important;
+                border-radius: 0.75rem !important;
+                padding: 1rem !important;
+            }
+
+            h2 {
+                font-size: 1.25rem !important;
+            }
+        }
+    </style>
+</body>
+
+</html>
